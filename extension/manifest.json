@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "WishGenius - Price Tracker & Wishlist",
+  "version": "1.0",
+  "description": "Universal shopping wishlist with automatic price drop alerts across Amazon, eBay, Etsy, and more",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "identity",
+    "notifications"
+  ],
+  "host_permissions": [
+    "http://localhost:8000/*",
+    "<all_urls>"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "WishGenius"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "oauth2": {
+    "client_id": "your-google-client-id.apps.googleusercontent.com",
+    "scopes": [
+      "openid",
+      "email",
+      "profile"
+    ]
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

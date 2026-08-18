@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WishGenius - Settings</title>
+    <link rel="stylesheet" href="http://localhost:8000/static/styles.css">
+</head>
+<body class="bg-gray-50">
+    <div class="w-full max-w-md mx-auto bg-white rounded-lg shadow-sm">
+        <div class="bg-brand-600 text-white p-4 rounded-t-lg">
+            <div class="flex items-center justify-between">
+                <h1 class="text-lg font-semibold">wishgenius</h1>
+                <button 
+                    data-action="show-dashboard"
+                    class="text-white hover:text-gray-200"
+                >
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="p-6">
+            <h2 class="text-xl font-semibold text-gray-800 mb-6">Settings</h2>
+
+            <div class="mb-6">
+                <h3 class="text-lg font-medium text-gray-700 mb-3">Profile</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center p-3 bg-gray-50 rounded-lg">
+                        <div class="w-10 h-10 bg-brand-100 rounded-full flex items-center justify-center mr-3">
+                            <span class="text-brand-600 font-semibold">S</span>
+                        </div>
+                        <div>
+                            <p class="font-medium text-gray-800">Shopper Account</p>
+                            <p class="text-sm text-gray-500">shopper@example.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h3 class="text-lg font-medium text-gray-700 mb-3">Preferences</h3>
+                <div class="space-y-3">
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-800">Price Drop Alerts</p>
+                            <p class="text-sm text-gray-500">Notify me immediately when tracked items go on sale</p>
+                        </div>
+                        <label class="relative inline-flex items-center cursor-pointer">
+                            <input type="checkbox" class="sr-only peer" checked>
+                            <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-brand-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-brand-600"></div>
+                        </label>
+                    </div>
+
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-800">Auto-Track Products</p>
+                            <p class="text-sm text-gray-500">Automatically save items I visit from supported retailers</p>
+                        </div>
+                        <label class="relative inline-flex items-center cursor-pointer">
+                            <input type="checkbox" class="sr-only peer">
+                            <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-brand-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-brand-600"></div>
+                        </label>
+                    </div>
+
+                    <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+                        <div>
+                            <p class="font-medium text-gray-800">Deal Digests</p>
+                            <p class="text-sm text-gray-500">Weekly email with the best savings from my wishlist</p>
+                        </div>
+                        <label class="relative inline-flex items-center cursor-pointer">
+                            <input type="checkbox" class="sr-only peer" checked>
+                            <div class="w-11 h-6 bg-gray-200 peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-brand-300 rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-brand-600"></div>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mb-6">
+                <h3 class="text-lg font-medium text-gray-700 mb-3">Data</h3>
+                <div class="space-y-3">
+                    <button class="w-full flex items-center justify-between p-3 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                        <div class="text-left">
+                            <p class="font-medium text-gray-800">Export Wishlist</p>
+                            <p class="text-sm text-gray-500">Download wishlist data as CSV or JSON</p>
+                        </div>
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+
+                    <button class="w-full flex items-center justify-between p-3 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                        <div class="text-left">
+                            <p class="font-medium text-gray-800">Share Wishlist</p>
+                            <p class="text-sm text-gray-500">Generate a public link for friends & family</p>
+                        </div>
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+
+                    <button class="w-full flex items-center justify-between p-3 bg-red-50 hover:bg-red-100 rounded-lg transition-colors">
+                        <div class="text-left">
+                            <p class="font-medium text-red-800">Clear Wishlist</p>
+                            <p class="text-sm text-red-600">Remove all saved products & price history</p>
+                        </div>
+                        <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-medium text-gray-700 mb-3">Support</h3>
+                <div class="space-y-3">
+                    <button class="w-full flex items-center justify-between p-3 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                        <div class="text-left">
+                            <p class="font-medium text-gray-800">Supported Retailers</p>
+                            <p class="text-sm text-gray-500">See the full list of compatible shopping sites</p>
+                        </div>
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+
+                    <button class="w-full flex items-center justify-between p-3 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors">
+                        <div class="text-left">
+                            <p class="font-medium text-gray-800">Help & FAQ</p>
+                            <p class="text-sm text-gray-500">Get answers to common questions</p>
+                        </div>
+                        <svg class="w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="p-4 border-t border-gray-200">
+            <div class="flex justify-between items-center">
+                <button 
+                    data-action="show-dashboard"
+                    class="text-sm text-gray-500 hover:text-gray-700"
+                >
+                    Back to Dashboard
+                </button>
+                <button 
+                    data-action="logout"
+                    class="text-sm text-red-500 hover:text-red-700"
+                >
+                    Logout
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
