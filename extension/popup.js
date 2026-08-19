@@ -189,6 +189,12 @@ uvicorn wishgenius.main:app --host 0.0.0.0 --port 8000 --reload</p>
         }
     }
 
+    async openSidebar() {
+        const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+        await chrome.sidePanel.open({ windowId: tab.windowId });
+        window.close();
+    }    
+
     attachEventListeners() {
         const app = document.getElementById('app');
         if (!app) return;
@@ -216,6 +222,8 @@ uvicorn wishgenius.main:app --host 0.0.0.0 --port 8000 --reload</p>
                 this.loadSettings();
             } else if (e.target.closest('[data-action="logout"]')) {
                 this.handleLogout();
+            } else if (e.target.closest('[data-action="toggle-sidebar"]')) {
+                this.openSidebar();
             }
         });
 
